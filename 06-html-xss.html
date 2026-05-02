@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML وثغرات XSS | ProgSec</title>
+    <style>
+        body {background:#0a0e27; color:#e0e0e0; font-family:'Segoe UI',sans-serif; line-height:1.9; padding:20px;}
+        .container {max-width:800px; margin:0 auto; background:#11162f; padding:40px; border-radius:12px; border:1px solid #2d3748;}
+        h2 {color:#00f5a0; margin-bottom:20px; font-size:2rem;}
+        h3 {color:#00d9f5; margin-top:30px; margin-bottom:15px;}
+        code {background:#1a1f3a; padding:2px 6px; border-radius:4px; color:#00f5a0; font-family:monospace;}
+        pre {background:#0a0e27; padding:15px; border-radius:8px; overflow-x:auto; border-right:3px solid #00f5a0; margin:20px 0;}
+        pre code {background:none; padding:0;}
+        a {color:#00d9f5; text-decoration:none; font-weight:bold;}
+        a:hover {text-decoration:underline;}
+        p {margin-bottom:15px;}
+        ul {margin-right:20px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+<h2>الدرس 6: ليش لازم تفهم HTML عشان تفهم XSS</h2>
+<p><strong>الهدف:</strong> ثغرة XSS معناها "حقن كود" في الصفحة.</p>
+<h3>مثال:</h3>
+<p>لو موقع يطبع اسمك كذا: <code>&lt;h1&gt;مرحبا يا أحمد&lt;/h1&gt;</code></p>
+<p>لو كتبت اسمك: <code>&lt;script&gt;alert('Hacked')&lt;/script&gt;</code></p>
+<p>بيصير الكود: <code>&lt;h1&gt;مرحبا يا &lt;script&gt;alert('Hacked')&lt;/script&gt;&lt;/h1&gt;</code></p>
+<p>والمتصفح بيشغل الكود! هذه XSS.</p>
+<h3>كيف تحمي نفسك كمطور؟</h3>
+<p>لا تطبع مدخلات المستخدم مباشرة. استخدم دوال تنظف الكود.</p>
+<p><a href="../index.html">← رجوع للرئيسية</a></p>
+
+    </div>
+</body>
+</html>

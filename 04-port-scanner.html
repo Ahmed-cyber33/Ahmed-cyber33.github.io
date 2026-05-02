@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نسوي سكانر بورتات بالبايثون | ProgSec</title>
+    <style>
+        body {background:#0a0e27; color:#e0e0e0; font-family:'Segoe UI',sans-serif; line-height:1.9; padding:20px;}
+        .container {max-width:800px; margin:0 auto; background:#11162f; padding:40px; border-radius:12px; border:1px solid #2d3748;}
+        h2 {color:#00f5a0; margin-bottom:20px; font-size:2rem;}
+        h3 {color:#00d9f5; margin-top:30px; margin-bottom:15px;}
+        code {background:#1a1f3a; padding:2px 6px; border-radius:4px; color:#00f5a0; font-family:monospace;}
+        pre {background:#0a0e27; padding:15px; border-radius:8px; overflow-x:auto; border-right:3px solid #00f5a0; margin:20px 0;}
+        pre code {background:none; padding:0;}
+        a {color:#00d9f5; text-decoration:none; font-weight:bold;}
+        a:hover {text-decoration:underline;}
+        p {margin-bottom:15px;}
+        ul {margin-right:20px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+<h2>الدرس 4: نبني سكانر بورتات بسيط</h2>
+<p><strong>الهدف:</strong> نطبق البرمجة على مشكلة أمنية حقيقية.</p>
+<h3>الكود:</h3>
+<pre><code>import socket
+
+target = "scanme.nmap.org" # موقع للتجربة قانونياً
+ports = [21, 22, 80, 443, 8080]
+
+for port in ports:
+    s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+    s.settimeout(1)
+    result = s.connect_ex((target, port))
+    if result == 0:
+        print(f"Port {port} مفتوح")
+    s.close()</code></pre>
+<h3>شرح:</h3>
+<p>الكود يجرب يتصل على كل بورت. إذا اتصل = البورت مفتوح وممكن يكون فيه خدمة نشتغل عليها.</p>
+<p><strong>تحذير:</strong> لا تجرب الكود إلا على أجهزة تملكها أو مواقع تسمح مثل scanme.nmap.org</p>
+<p><a href="../index.html">← رجوع للرئيسية</a></p>
+
+    </div>
+</body>
+</html>

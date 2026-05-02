@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>التشفير Hash بكلمات السر | ProgSec</title>
+    <style>
+        body {background:#0a0e27; color:#e0e0e0; font-family:'Segoe UI',sans-serif; line-height:1.9; padding:20px;}
+        .container {max-width:800px; margin:0 auto; background:#11162f; padding:40px; border-radius:12px; border:1px solid #2d3748;}
+        h2 {color:#00f5a0; margin-bottom:20px; font-size:2rem;}
+        h3 {color:#00d9f5; margin-top:30px; margin-bottom:15px;}
+        code {background:#1a1f3a; padding:2px 6px; border-radius:4px; color:#00f5a0; font-family:monospace;}
+        pre {background:#0a0e27; padding:15px; border-radius:8px; overflow-x:auto; border-right:3px solid #00f5a0; margin:20px 0;}
+        pre code {background:none; padding:0;}
+        a {color:#00d9f5; text-decoration:none; font-weight:bold;}
+        a:hover {text-decoration:underline;}
+        p {margin-bottom:15px;}
+        ul {margin-right:20px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+<h2>الدرس 7: ليش نستخدم Hash للباسورد؟</h2>
+<p><strong>الهدف:</strong> لو انسرقت قاعدة البيانات، الباسوردات تكون مشفرة.</p>
+<h3>جرب بنفسك بالبايثون:</h3>
+<pre><code>import hashlib
+
+password = "Ahmed123"
+hashed = hashlib.sha256(password.encode()).hexdigest()
+print(hashed)
+# الناتج: 8d3f... مستحيل ترجعه لـ Ahmed123</code></pre>
+<h3>ليش SHA256؟</h3>
+<p>خوارزمية اتجاه واحد. تقدر تحول Ahmed123 إلى hash، بس ما تقدر ترجع من hash إلى Ahmed123.</p>
+<h3>تحدي عملي 🔥</h3>
+<p>سوي برنامج يطلب باسورد من المستخدم ويطبع الـhash حقه.</p>
+<p><a href="../index.html">← رجوع للرئيسية</a></p>
+
+    </div>
+</body>
+</html>

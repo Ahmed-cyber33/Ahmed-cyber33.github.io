@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>إيش هو الإنترنت؟ IP, DNS, HTTP | ProgSec</title>
+    <style>
+        body {background:#0a0e27; color:#e0e0e0; font-family:'Segoe UI',sans-serif; line-height:1.9; padding:20px;}
+        .container {max-width:800px; margin:0 auto; background:#11162f; padding:40px; border-radius:12px; border:1px solid #2d3748;}
+        h2 {color:#00f5a0; margin-bottom:20px; font-size:2rem;}
+        h3 {color:#00d9f5; margin-top:30px; margin-bottom:15px;}
+        code {background:#1a1f3a; padding:2px 6px; border-radius:4px; color:#00f5a0; font-family:monospace;}
+        pre {background:#0a0e27; padding:15px; border-radius:8px; overflow-x:auto; border-right:3px solid #00f5a0; margin:20px 0;}
+        pre code {background:none; padding:0;}
+        a {color:#00d9f5; text-decoration:none; font-weight:bold;}
+        a:hover {text-decoration:underline;}
+        p {margin-bottom:15px;}
+        ul {margin-right:20px;}
+    </style>
+</head>
+<body>
+    <div class="container">
+        
+<h2>الدرس 1: إيش هو الإنترنت فعلاً؟</h2>
+<p><strong>الهدف:</strong> قبل ما تخترق موقع، لازم تفهم كيف يشتغل.</p>
+<h3>1. IP Address = عنوان بيتك</h3>
+<p>كل جهاز على النت له رقم IP مثل <code>142.250.185.46</code>. هذا عنوان جوجل. بدون IP ما تقدر الأجهزة تتكلم مع بعض.</p>
+<h3>2. DNS = دليل التلفون</h3>
+<p>إحنا نكتب <code>google.com</code> بس الكمبيوتر ما يفهمه. DNS يحوله لرقم IP. اكتب بجهازك: <code>ping google.com</code> وشوف الرقم.</p>
+<h3>3. HTTP = اللغة</h3>
+<p>لما تطلب صفحة، متصفحك يرسل <code>GET /index.html</code> للسيرفر. السيرفر يرد بـ HTML. هذي هي لغة الويب.</p>
+<h3>تحدي عملي 🔥</h3>
+<p>1. افتح CMD أو Terminal<br>2. اكتب <code>nslookup facebook.com</code><br>3. صور النتيجة وشاركها بالديسكورد</p>
+<h3>كويز سريع</h3>
+<p><strong>س: إيش وظيفة DNS؟</strong><br>A) يخزن الصور<br>B) يحول الأسماء إلى IP<br>C) يشفر البيانات<br><em>الجواب: B</em></p>
+<p><a href="../index.html">← رجوع للرئيسية</a></p>
+
+    </div>
+</body>
+</html>
